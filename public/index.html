@@ -3,9 +3,67 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Prsthaa</title>
+    <title>Prsthaa — Personalized Stationery & Gifts</title>
+    <meta name="description" content="Prsthaa — custom notebooks, magnetic bookmarks, polaroid prints, photo frames & picture books. Handcrafted gifts made with care." />
+    <style>
+      body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; color:#2b2b2b; background:#fff7f6; }
+      .wrap { max-width:1000px; margin:36px auto; padding:20px;}
+      header { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+      .logo { display:flex; align-items:center; gap:12px; }
+      .logo img { height:44px; width:auto; border-radius:6px; }
+      h1 { font-weight:200; color:#5A4337; margin:0; font-size:36px; }
+      p.lead { color:#6f5e52; margin-top:8px; }
+      nav a { margin-left:12px; color:#6B4A3E; text-decoration:none; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-top:28px; }
+      .card { background:#fff; padding:14px; border-radius:12px; box-shadow:0 6px 18px rgba(20,20,20,0.04); }
+      footer { margin-top:40px; font-size:14px; color:#7a6858; }
+      .cta { display:inline-block; margin-top:12px; padding:10px 14px; border-radius:20px; background:#F7EDE7; color:#5A4337; text-decoration:none; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div class="wrap">
+      <header>
+        <div class="logo">
+          <img src="/logo.jpg" alt="Prsthaa logo" />
+          <div>
+            <h1>Prsthaa</h1>
+            <div style="font-size:12px; color:#8b7768">Personalized stationery & heartfelt keepsakes</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#shop">Shop</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section id="hero" style="margin-top:22px;">
+        <p class="lead">Custom notebooks, magnetic bookmarks, polaroid prints, photo frames and picture books — crafted with care. Upload photos when ordering for personalized keepsakes.</p>
+        <a class="cta" href="#shop">Explore Collections</a>
+      </section>
+
+      <section id="shop" style="margin-top:28px;">
+        <div class="grid">
+          <div class="card"><strong>Customized Notebooks</strong><div style="margin-top:8px;color:#6f5e52">Softcover A5 notebooks with your photo on the cover.</div></div>
+          <div class="card"><strong>Magnetic Bookmarks</strong><div style="margin-top:8px;color:#6f5e52">Elegant magnetic bookmarks in sets of 4 — customize with images.</div></div>
+          <div class="card"><strong>Polaroid Prints</strong><div style="margin-top:8px;color:#6f5e52">4x6 instant-style prints from your photos.</div></div>
+          <div class="card"><strong>Photo Frames</strong><div style="margin-top:8px;color:#6f5e52">Minimal desk frames — ready for your favorite picture.</div></div>
+          <div class="card"><strong>Picture Books</strong><div style="margin-top:8px;color:#6f5e52">Personalized storybooks built from your photos and captions.</div></div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:36px;">
+        <div class="card" style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-weight:600">Contact</div>
+            <div style="margin-top:6px;color:#6f5e52">Questions about custom work or bulk orders? Email us at <strong>hello@prsthaa.com</strong></div>
+          </div>
+          <a class="cta" href="mailto:hello@prsthaa.com">Email us</a>
+        </div>
+      </section>
+
+      <footer>
+        © Prsthaa — handcrafted personalized stationery
+      </footer>
+    </div>
   </body>
 </html>
