@@ -7,7 +7,7 @@
     <meta name="description" content="Prsthaa — custom notebooks, magnetic bookmarks, polaroid prints, photo frames & picture books. Handcrafted gifts made with care." />
     <style>
       body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; color:#2b2b2b; background:#fff7f6; }
-      .wrap { max-width:1000px; margin:36px auto; padding:20px;}
+      .wrap { max-width:1200px; margin:36px auto; padding:20px; }
       header { display:flex; align-items:center; justify-content:space-between; gap:16px; }
       .logo { display:flex; align-items:center; gap:12px; }
       .logo img { height:44px; width:auto; border-radius:6px; }
@@ -16,8 +16,12 @@
       nav a { margin-left:12px; color:#6B4A3E; text-decoration:none; }
       .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-top:28px; }
       .card { background:#fff; padding:14px; border-radius:12px; box-shadow:0 6px 18px rgba(20,20,20,0.04); }
-      footer { margin-top:40px; font-size:14px; color:#7a6858; }
-      .cta { display:inline-block; margin-top:12px; padding:10px 14px; border-radius:20px; background:#F7EDE7; color:#5A4337; text-decoration:none; }
+      footer a:hover { text-decoration:underline; }
+      /* Footer-specific small responsive tweaks */
+      @media (max-width:820px) {
+        .wrap { padding:16px; }
+        footer .columns { flex-direction:column; gap:28px; }
+      }
     </style>
   </head>
   <body>
@@ -38,7 +42,7 @@
 
       <section id="hero" style="margin-top:22px;">
         <p class="lead">Custom notebooks, magnetic bookmarks, polaroid prints, photo frames and picture books — crafted with care. Upload photos when ordering for personalized keepsakes.</p>
-        <a class="cta" href="#shop">Explore Collections</a>
+        <a class="cta" href="#shop" style="display:inline-block; margin-top:12px; padding:10px 14px; border-radius:20px; background:#F7EDE7; color:#5A4337; text-decoration:none;">Explore Collections</a>
       </section>
 
       <section id="shop" style="margin-top:28px;">
@@ -57,13 +61,70 @@
             <div style="font-weight:600">Contact</div>
             <div style="margin-top:6px;color:#6f5e52">Questions about custom work or bulk orders? Email us at <strong>hello@prsthaa.com</strong></div>
           </div>
-          <a class="cta" href="mailto:hello@prsthaa.com">Email us</a>
+          <a class="cta" href="mailto:hello@prsthaa.com" style="padding:10px 14px; border-radius:20px; background:#F7EDE7; color:#5A4337; text-decoration:none;">Email us</a>
         </div>
       </section>
-
-      <footer>
-        © Prsthaa — handcrafted personalized stationery
-      </footer>
     </div>
+
+    <!-- FOOTER -->
+    <footer style="background:#E6F4F9; padding:50px 20px; color:#333; font-family:system-ui, sans-serif;">
+      <div style="max-width:1200px; margin:auto; display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between; align-items:flex-start;">
+        <!-- Left: Logo + Description -->
+        <div style="flex:1 1 250px; min-width:250px; text-align:left;">
+          <div style="width:80px; height:80px; border-radius:50%; background:#ccc; margin-bottom:15px; overflow:hidden;">
+            <img src="https://via.placeholder.com/80" alt="Logo" style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+          <p style="font-size:14px; line-height:1.6; max-width:320px;">
+            A team of very passionate people, designing with a purpose. A dream to bring a cultural revival. Make a place in this world, for the world we create. One product at a time ✨
+          </p>
+        </div>
+
+        <!-- Middle: Shop By -->
+        <div style="flex:1 1 200px; min-width:200px;">
+          <h3 style="font-size:16px; font-weight:700; margin-bottom:12px;">SHOP BY</h3>
+          <ul style="list-style:none; padding:0; margin:0; font-size:14px; line-height:1.8;">
+            <li><a href="#" style="color:#333; text-decoration:none;">Diaries & Sketchbooks</a></li>
+            <li><a href="#" style="color:#333; text-decoration:none;">Planners & Calendars</a></li>
+            <li><a href="#" style="color:#333; text-decoration:none;">Notebooks</a></li>
+            <li><a href="#" style="color:#333; text-decoration:none;">Journals</a></li>
+            <li><a href="#" style="color:#333; text-decoration:none;">Gift Combo</a></li>
+          </ul>
+        </div>
+
+        <!-- Right: Important Links + Customer Service -->
+        <div style="flex:1 1 350px; min-width:250px;">
+          <div style="display:flex; gap:40px; flex-wrap:wrap;">
+            <div style="min-width:140px;">
+              <h3 style="font-size:16px; font-weight:700; margin-bottom:12px;">IMPORTANT LINKS</h3>
+              <ul style="list-style:none; padding:0; margin:0; font-size:14px; line-height:1.8;">
+                <li><a href="#" style="color:#333; text-decoration:none;">About Us</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">FAQ's</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Shipping Policy</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Privacy Policy</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Return And Refund Policy</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Terms And Conditions</a></li>
+              </ul>
+            </div>
+
+            <div style="min-width:140px;">
+              <h3 style="font-size:16px; font-weight:700; margin-bottom:12px;">CUSTOMER SERVICE</h3>
+              <ul style="list-style:none; padding:0; margin:0; font-size:14px; line-height:1.8;">
+                <li><a href="#" style="color:#333; text-decoration:none;">Contact Us</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Our Blogs</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">My Account</a></li>
+                <li><a href="#" style="color:#333; text-decoration:none;">Track Your Order</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div style="display:flex; gap:12px; margin-top:20px;">
+            <a href="#" style="width:36px; height:36px; border-radius:50%; background:#fff; display:flex; justify-content:center; align-items:center; box-shadow:0 2px 6px rgba(0,0,0,0.1);"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" style="width:18px;" /></a>
+            <a href="#" style="width:36px; height:36px; border-radius:50%; background:#fff; display:flex; justify-content:center; align-items:center; box-shadow:0 2px 6px rgba(0,0,0,0.1);"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:18px;" /></a>
+            <a href="#" style="width:36px; height:36px; border-radius:50%; background:#fff; display:flex; justify-content:center; align-items:center; box-shadow:0 2px 6px rgba(0,0,0,0.1);"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube" style="width:18px;" /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
